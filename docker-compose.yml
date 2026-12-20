@@ -1,0 +1,10 @@
+services:
+  pokedex:
+    build:
+      context: .
+      args:
+        POKEAPI_URL: ${POKEAPI_URL}
+    container_name: pokedex_app
+    restart: unless-stopped
+    ports:
+      - "8080:80"

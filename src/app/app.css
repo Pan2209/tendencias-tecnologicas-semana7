@@ -1,0 +1,52 @@
+.pokedex {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem 3rem;
+}
+
+.pokedex__header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.pokedex__header h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.5rem;
+  color: #0f172a;
+}
+
+.pokedex__header p {
+  margin: 0;
+  color: #475569;
+}
+
+.pokedex__status {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #475569;
+}
+
+.pokedex__status--error {
+  color: #b91c1c;
+}
+
+.pokedex__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.25rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .pokedex__header h1 {
+    color: #f1f5f9;
+  }
+
+  .pokedex__header p,
+  .pokedex__status {
+    color: #cbd5e1;
+  }
+
+  .pokedex__status--error {
+    color: #fca5a5;
+  }
+}

@@ -1,0 +1,11 @@
+<article class="pokemon-card">
+  <span class="pokemon-card__number">{{ number() }}</span>
+  <img
+    class="pokemon-card__image"
+    [src]="pokemon().image"
+    [alt]="pokemon().name"
+    loading="lazy"
+  />
+  <h2 class="pokemon-card__name">{{ pokemon().name }}</h2>
+  <p class="pokemon-card__description">{{ pokemon().description }}</p>
+</article>

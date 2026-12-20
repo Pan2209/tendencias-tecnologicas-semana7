@@ -1,0 +1,18 @@
+<main class="pokedex">
+  <header class="pokedex__header">
+    <h1>Pokédex</h1>
+    <p>Los primeros 10 Pokémon consultados desde la PokeAPI</p>
+  </header>
+
+  @if (loading()) {
+    <p class="pokedex__status">Cargando Pokémon...</p>
+  } @else if (error()) {
+    <p class="pokedex__status pokedex__status--error">{{ error() }}</p>
+  } @else {
+    <section class="pokedex__grid">
+      @for (pokemon of pokemons(); track pokemon.id) {
+        <app-pokemon-card [pokemon]="pokemon" />
+      }
+    </section>
+  }
+</main>
